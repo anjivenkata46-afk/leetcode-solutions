@@ -1,9 +1,12 @@
-SELECT DISTINCT l1.num AS ConsecutiveNums
-FROM (
-    SELECT 
+# Write your MySQL query statement below
+WITH ConsecutiveLogs AS (
+    SELECT
         num,
-        LEAD(num, 1) OVER (ORDER BY id) AS next_num1,
-        LEAD(num, 2) OVER (ORDER BY id) AS next_num2
+        LAG(num, 1) OVER (ORDER BY id) AS prev1,
+        LAG(num, 2) OVER (ORDER BY id) AS prev2
     FROM Logs
-) l1
-WHERE l1.num = l1.next_num1 AND l1.num = l1.next_num2;
+)
+SELECT DISTINCT num AS ConsecutiveNums
+FROM ConsecutiveLogs
+WHERE num = prev1
+  AND num = prev2;
