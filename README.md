@@ -629,6 +629,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0184-department-highest-salary](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0184-department-highest-salary/) | Medium |
 | [0185-department-top-three-salaries](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0584-find-customer-referee](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0584-find-customer-referee/) | Easy |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0620-not-boring-movies](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0620-not-boring-movies/) | Easy |
 ## Rolling Hash
 | Problem Name | Difficulty |
