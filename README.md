@@ -129,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0140-word-break-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0140-word-break-ii/) | Hard |
 | [0212-word-search-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
 | [0216-combination-sum-iii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0216-combination-sum-iii/) | Medium |
+| [0357-count-numbers-with-unique-digits](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0233-number-of-digit-one](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0233-number-of-digit-one/) | Hard |
 | [0343-integer-break](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0343-integer-break/) | Medium |
 | [0354-russian-doll-envelopes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
+| [0357-count-numbers-with-unique-digits](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -220,6 +222,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0233-number-of-digit-one](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0233-number-of-digit-one/) | Hard |
 | [0342-power-of-four](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 | [0343-integer-break](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0343-integer-break/) | Medium |
+| [0357-count-numbers-with-unique-digits](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [1175-prime-arrangements](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/1175-prime-arrangements/) | Easy |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
