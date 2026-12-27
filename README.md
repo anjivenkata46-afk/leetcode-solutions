@@ -177,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0227-basic-calculator-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -363,6 +364,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -398,6 +400,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -495,6 +498,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0211-design-add-and-search-words-data-structure](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -530,6 +534,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -674,6 +679,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
