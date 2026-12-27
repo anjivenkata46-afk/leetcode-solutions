@@ -630,6 +630,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0185-department-top-three-salaries](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0262-trips-and-users](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0262-trips-and-users/) | Hard |
 | [0584-find-customer-referee](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0584-find-customer-referee/) | Easy |
+| [0585-investments-in-2016](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0585-investments-in-2016/) | Medium |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0608-tree-node](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0608-tree-node/) | Medium |
