@@ -240,6 +240,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0368-largest-divisible-subset](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0382-linked-list-random-node](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0382-linked-list-random-node/) | Medium |
 | [1175-prime-arrangements](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/1175-prime-arrangements/) | Easy |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
@@ -367,6 +368,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0234-palindrome-linked-list](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0355-design-twitter](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0355-design-twitter/) | Medium |
+| [0382-linked-list-random-node](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0382-linked-list-random-node/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -795,4 +797,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0382-linked-list-random-node](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0382-linked-list-random-node/) | Medium |
+## Reservoir Sampling
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0382-linked-list-random-node](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0382-linked-list-random-node/) | Medium |
 <!---LeetCode Topics End-->
