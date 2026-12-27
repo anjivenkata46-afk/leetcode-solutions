@@ -245,6 +245,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0380-insert-delete-getrandom-o1](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0382-linked-list-random-node](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0382-linked-list-random-node/) | Medium |
 | [0384-shuffle-an-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0384-shuffle-an-array/) | Medium |
+| [0390-elimination-game](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0390-elimination-game/) | Medium |
 | [1175-prime-arrangements](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/1175-prime-arrangements/) | Easy |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
@@ -354,6 +355,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0233-number-of-digit-one](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0233-number-of-digit-one/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0342-power-of-four](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
+| [0390-elimination-game](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0390-elimination-game/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
