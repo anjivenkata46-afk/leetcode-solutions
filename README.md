@@ -637,6 +637,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1280-students-and-examinations](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/1280-students-and-examinations/) | Easy |
+| [1341-movie-rating](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/1341-movie-rating/) | Medium |
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
