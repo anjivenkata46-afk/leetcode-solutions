@@ -208,6 +208,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0232-implement-queue-using-stacks](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+| [0385-mini-parser](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0385-mini-parser/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -280,6 +281,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0227-basic-calculator-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0344-reverse-string](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0385-mini-parser](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0385-mini-parser/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -420,6 +422,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
+| [0385-mini-parser](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0385-mini-parser/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
