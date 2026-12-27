@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0354-russian-doll-envelopes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -173,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0221-maximal-square](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0221-maximal-square/) | Medium |
 | [0233-number-of-digit-one](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0233-number-of-digit-one/) | Hard |
 | [0343-integer-break](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0343-integer-break/) | Medium |
+| [0354-russian-doll-envelopes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -304,6 +306,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0354-russian-doll-envelopes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -399,6 +402,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0349-intersection-of-two-arrays](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
+| [0354-russian-doll-envelopes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -726,4 +730,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0354-russian-doll-envelopes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
 <!---LeetCode Topics End-->
