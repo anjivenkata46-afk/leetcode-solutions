@@ -209,6 +209,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0234-palindrome-linked-list](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0385-mini-parser](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0385-mini-parser/) | Medium |
+| [0388-longest-absolute-file-path](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0388-longest-absolute-file-path/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -282,6 +283,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0344-reverse-string](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0385-mini-parser](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0385-mini-parser/) | Medium |
+| [0388-longest-absolute-file-path](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0388-longest-absolute-file-path/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -424,6 +426,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0385-mini-parser](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0385-mini-parser/) | Medium |
 | [0386-lexicographical-numbers](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0386-lexicographical-numbers/) | Medium |
+| [0388-longest-absolute-file-path](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0388-longest-absolute-file-path/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
