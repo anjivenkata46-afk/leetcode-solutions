@@ -423,6 +423,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0385-mini-parser](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0385-mini-parser/) | Medium |
+| [0386-lexicographical-numbers](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0386-lexicographical-numbers/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -540,6 +541,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0212-word-search-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
+| [0386-lexicographical-numbers](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0386-lexicographical-numbers/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
