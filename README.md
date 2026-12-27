@@ -223,6 +223,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0342-power-of-four](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 | [0343-integer-break](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0343-integer-break/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
+| [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [1175-prime-arrangements](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/1175-prime-arrangements/) | Easy |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
@@ -395,6 +396,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+| [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -482,6 +484,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -708,10 +711,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
@@ -741,4 +746,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0354-russian-doll-envelopes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
+## Bézout's Lemma
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
+## Extended Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0365-water-and-jug-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 <!---LeetCode Topics End-->
