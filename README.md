@@ -65,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0350-intersection-of-two-arrays-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0354-russian-doll-envelopes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -686,6 +687,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0218-the-skyline-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0218-the-skyline-problem/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0355-design-twitter/) | Medium |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
