@@ -94,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -397,6 +398,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0222-count-complete-tree-nodes](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -482,6 +484,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0128-longest-consecutive-sequence](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -522,6 +525,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0225-implement-stack-using-queues](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0341-flatten-nested-list-iterator](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -684,6 +688,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0218-the-skyline-problem/) | Hard |
 | [0220-contains-duplicate-iii](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Prime Factorization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -717,4 +722,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/anjivenkata46-afk/leetcode-solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 <!---LeetCode Topics End-->
